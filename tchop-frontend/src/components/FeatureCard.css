@@ -1,0 +1,16 @@
+.card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.card h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.card a {
+  color: black;
+  text-decoration: underline;
+  font-weight: 500;
+}
